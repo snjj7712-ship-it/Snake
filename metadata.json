@@ -1,0 +1,6 @@
+{
+  "name": "Snake Arcade",
+  "description": "A crisp, responsive Snake game with keyboard and touch controls, difficulty modes, synthesized sound effects, and local high-score tracking.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
